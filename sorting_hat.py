@@ -76,8 +76,11 @@ elif answer == 4:
   gryffindor = gryffindor + 4
 else:
   print('Wrong input.')
-  
+
+
+print("Your House Results are: ")
 print("Gryffindor: ", gryffindor)
 print("Ravenclaw: ", ravenclaw)
 print("Hufflepuff: ", hufflepuff)
 print("Slytherin: ", slytherin)
+
